@@ -1,0 +1,16 @@
+export const ROUTE_PATHS = {
+  login: '/login',
+  register: '/register',
+  dashboard: '/',
+  projects: '/projects',
+  projectDetails: '/projects/:projectId',
+  team: '/team',
+  tasks: '/tasks',
+  kanban: '/kanban',
+  chat: '/chat',
+  notifications: '/notifications',
+  files: '/files',
+  analytics: '/analytics',
+  profile: '/profile',
+  settings: '/settings',
+}
