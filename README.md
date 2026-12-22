@@ -1,6 +1,15 @@
 # Taskora
 
-Taskora is a responsive real-time project management and team collaboration app built for the InternEzy Week 9 full-stack project.
+Taskora is a responsive project management and team collaboration app built for the InternEzy Week 9 full-stack project. It gives teams one place to plan projects, organize work, and keep up with progress. Members can create projects, invite teammates, assign tasks, and follow work on a Kanban board or dashboard. Realtime chat, notifications, and private file sharing help keep project communication and resources together.
+
+The app uses Supabase for authentication, database access, realtime updates, and file storage. Its responsive interface is designed to work across desktop, tablet, and mobile screens.
+
+## Typical workflow
+
+1. Register or sign in to your account.
+2. Create a project and invite teammates with appropriate roles.
+3. Add tasks, assign owners, and track their status on the Kanban board.
+4. Share updates in project chat, manage files, and review progress in analytics.
 
 ## Technology
 
